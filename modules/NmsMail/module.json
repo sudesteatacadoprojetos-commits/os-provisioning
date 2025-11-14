@@ -1,0 +1,18 @@
+{
+    "name": "NmsMail",
+    "alias": "Mail",
+    "description": "apps.NmsMail",
+    "keywords": [],
+    "active": 0,
+    "order": 0,
+    "icon": "OS_Mail.png",
+    "category": "Administration",
+    "providers": [
+        "Modules\\NmsMail\\Providers\\MailServiceProvider"
+    ],
+    "aliases": {},
+    "files": [
+        "start.php"
+    ],
+    "requires": []
+}

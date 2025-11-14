@@ -1,0 +1,52 @@
+<?php
+
+/**
+ * Copyright (c) NMS PRIME GmbH ("NMS PRIME Community Version")
+ * and others – powered by CableLabs. All rights reserved.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at:
+ *
+ * http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+namespace Modules\HfcReq\Entities;
+
+$configuration = [
+    'link' => null,
+    'parent' => '',
+    'MenuItems' => [
+        'NetElementType' => [
+            'link'	=> 'NetElementType.index',
+            'icon'	=> 'fa-object-group',
+            'class' => NetElementType::class,
+        ],
+        'NetElement' => [
+            'link'	=> 'NetElement.index',
+            'icon'	=> 'fa-object-ungroup',
+            'class' => NetElement::class,
+        ],
+    ],
+    'hfParameters' => [
+        'us_pwr' => 'US Power',
+        'us_snr' => 'US SNR',
+        'ds_pwr' => 'DS Power',
+        'ds_snr' => 'DS SNR',
+    ],
+];
+
+if (\Module::collections()->has('HfcBase')) {
+    $configuration['link'] = 'HfcBase.index';
+    $configuration['parent'] = 'HfcBase';
+}
+
+$configuration['hasIcingaWeb2'] = is_dir('/usr/share/icingaweb2');
+
+return $configuration;

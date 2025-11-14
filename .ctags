@@ -1,0 +1,12 @@
+--exclude=.git
+--exclude=Documenation/*
+--exclude=modules/*/Assets/*
+--exclude=node_modules/*
+--exclude=public-ccc/components/*
+--exclude=public/components/*
+--exclude=public/css/*
+--exclude=public/js/leaflet/*
+--exclude=public/vendor/*
+--exclude=storage/*
+--exclude=vendor/*
+--recurse=yes

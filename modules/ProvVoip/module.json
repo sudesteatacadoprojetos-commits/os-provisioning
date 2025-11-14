@@ -1,0 +1,18 @@
+{
+    "name": "ProvVoip",
+    "alias": "VoIP",
+    "description": "apps.ProvVoip",
+    "keywords": [],
+    "active": 1,
+    "order": 30,
+    "icon": "OS_VoIP.png",
+    "category": "Provisioning",
+    "providers": [
+        "Modules\\ProvVoip\\Providers\\ProvVoipServiceProvider"
+    ],
+    "aliases": {},
+    "files": [
+        "start.php"
+    ],
+    "requires": []
+}

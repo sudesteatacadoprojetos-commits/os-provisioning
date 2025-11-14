@@ -1,0 +1,18 @@
+@import '/node_modules/fontawesome-4.7/css/font-awesome';
+
+@import '/node_modules/jquery-ui/themes/base/all';
+@import '/node_modules/bootstrap/dist/css/bootstrap';
+@import '/components/assets-admin/css/style';
+@import '/components/assets-admin/css/style-bs4';
+@import '/components/assets-admin/css/style-responsive';
+@import '/components/assets-admin/css/theme/default';
+
+@import '/node_modules/ion-rangeslider/css/ion.rangeSlider';
+@import '/components/assets-admin/css/color_config';
+
+@import '/node_modules/datatables.net-buttons-bs4/css/buttons.bootstrap4';
+@import '/node_modules/datatables.net-responsive-bs4/css/responsive.bootstrap4';
+@import '/node_modules/datatables.net-bs4/css/dataTables.bootstrap4';
+
+@import '/node_modules/select2/dist/css/select2';
+@import '/node_modules/vue3-snotify/dist/style';

@@ -1,0 +1,18 @@
+{
+    "name": "HfcSnmp",
+    "alias": "Control",
+    "description": "apps.HfcSnmp",
+    "keywords": [],
+    "active": 1,
+    "order": 140,
+    "icon": "OS_Control.png",
+    "category": "Failure Management",
+    "providers": [
+        "Modules\\HfcSnmp\\Providers\\HfcSnmpServiceProvider"
+    ],
+    "aliases": {},
+    "files": [
+        "start.php"
+    ],
+    "requires": []
+}

@@ -1,0 +1,53 @@
+/var/www/nmsprime/storage/logs/laravel.log {
+    weekly
+    missingok
+    rotate 6
+#   compress
+#   delaycompress
+    notifempty
+    create 644 apache apache
+    postrotate
+        /usr/bin/systemctl restart supervisord || true
+    endscript
+}
+
+/var/www/nmsprime/storage/logs/billing.log
+/var/www/nmsprime/storage/logs/bank-transactions.log
+{
+    monthly
+    missingok
+    rotate 6
+    create 644 apache apache
+    postrotate
+        /usr/bin/systemctl restart supervisord || true
+    endscript
+}
+
+/var/www/nmsprime/storage/logs/worker.log {
+    monthly
+    missingok
+    rotate 3
+    notifempty
+    create 644 root apache
+    postrotate
+        /usr/bin/systemctl restart supervisord || true
+    endscript
+}
+
+/var/www/nmsprime/storage/logs/websockets.log {
+    monthly
+    missingok
+    rotate 3
+    notifempty
+    create 644 apache apache
+    postrotate
+        /usr/bin/systemctl restart supervisord || true
+    endscript
+}
+
+/var/log/remote {
+    daily
+    missingok
+    rotate 7
+    create 644 apache apache
+}

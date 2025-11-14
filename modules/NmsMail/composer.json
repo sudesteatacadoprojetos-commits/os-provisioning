@@ -1,0 +1,13 @@
+{
+	"name": "nmsprime-modules/nmsmail",
+	"description": "NMS Prime MailModule",
+	"authors": [{
+		"name": "NMS Prime GmbH",
+		"email": "info@nmsprime.com"
+	}],
+	"autoload": {
+		"psr-4": {
+			"Modules\\NmsMail\\": ""
+		}
+	}
+}

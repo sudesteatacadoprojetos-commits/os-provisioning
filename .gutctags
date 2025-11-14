@@ -1,0 +1,25 @@
+
+--regex-C=/$x/x/x/e/ The ctags parser currently doesn't support comments
+--regex-C=/$x/x/x/e/ This is a work-around which works with '/' characters
+--regex-C=/$x/x/x/e/ http://stackoverflow.com/questions/10973224/how-to-add-comments-to-an-exuberant-ctags-config-file
+--regex-C=/$x/x/x/e/
+--regex-C=/$x/x/x/e/ This file is used by the gutentags vim plugin for live creation of tags file
+--regex-C=/$x/x/x/e/ if you are using a root path other than “nmsprime” AND you are using gutentags: extend this file for your path
+--regex-C=/$x/x/x/e/ comment by par: local excludes (e.g. --exclude=vendor/*) are sometimes ignored and let the tags file explode
+--regex-C=/$x/x/x/e/ so we use this unusual patterns
+
+--recurse=yes
+--exclude=.deprecated/*
+--exclude=.git
+--exclude=Documentation/*
+--exclude=modules/*/Assets/*
+--exclude=node_modules/*
+--exclude=public-ccc/components/*
+--exclude=public/components/*
+--exclude=public/css/*
+--exclude=public/js/*
+--exclude=public/vendor/*
+--exclude=storage/*
+--exclude=vendor/*
+--exclude=public/js/leaflet/*
+--exclude=*.json

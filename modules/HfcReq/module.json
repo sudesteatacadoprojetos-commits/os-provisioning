@@ -1,0 +1,17 @@
+{
+    "name": "HfcReq",
+    "alias": "",
+    "description": "HFC Req",
+    "keywords": [],
+    "active": 1,
+    "order": 110,
+    "icon": "fa-random",
+    "providers": [
+        "Modules\\HfcReq\\Providers\\HfcReqServiceProvider"
+    ],
+    "aliases": {},
+    "files": [
+        "start.php"
+    ],
+    "requires": []
+}

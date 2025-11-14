@@ -1,0 +1,85 @@
+/bootstrap/compiled.php
+/vendor
+composer.phar
+/node_modules
+.env
+.DS_Store
+*.sublime*
+*.vscode*
+*.phpintel*
+*.fuse_hidden*
+Thumbs.db
+storage/systemd/
+storage/hfc/
+storage/framework/
+storage/debugbar/
+storage/xdebug/
+
+################################################################################
+# vim (https://github.com/github/gitignore/blob/master/Global/Vim.gitignore)
+# Swap
+[._]*.s[a-v][a-z]
+!*.svg  # comment out if you don't need vector files
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+# Session
+Session.vim
+Sessionx.vim
+# Temporary
+.netrwhist
+*~
+# Auto-generated tag files
+tags
+# Persistent undo
+[._]*.un~
+
+
+# sublime trash dir
+.Trash-1000/
+
+sql-reset.sh
+cp-script.sh
+
+/.idea
+/modules/HfcSnmp/Entities/._.DS_Store
+/modules/HfcSnmp/Http/Controllers/._.DS_Store
+
+Documentation/doxyfile.bak
+Documentation/doxywarn.log
+code_analysis.txt
+
+# ignore queue process pid's
+*queue.pid
+
+# ignore debug output from testing
+phpunit/*.htm
+phpunit/*.txt
+
+# ignore xml files created from template
+phpunit/*.xml
+
+# modules status file
+modules_statuses.json
+
+# checksum files to detect changes in CSV files
+storage/app/config/provvoip/carrier_codes__sha1sum
+storage/app/config/provvoip/ekp_codes__sha1sum
+
+# linked storage folder
+public/storage
+# compiled assets
+public/css
+public/js
+public/images
+public/fonts
+public/mix-manifest.json
+
+_ide_helper.php
+
+npm-debug.log
+
+# sql files
+*.sql
+

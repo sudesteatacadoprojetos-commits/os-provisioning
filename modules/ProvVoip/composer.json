@@ -1,0 +1,13 @@
+{
+	"name": "nmsprime-modules/provvoip",
+	"description": "NMS Prime VOIP Provisioning Module",
+	"authors": [{
+		"name": "NMS Prime GmbH",
+		"email": "info@nmsprime.com"
+	}],
+	"autoload": {
+		"psr-4": {
+			"Modules\\ProvVoip\\": ""
+		}
+	}
+}
